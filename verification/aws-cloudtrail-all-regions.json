@@ -2,7 +2,7 @@
   "control_id": "PB-AWS-001",
   "slug": "aws-cloudtrail-all-regions",
   "verified": true,
-  "verified_at": "2026-11-30T19:57:12Z",
+  "verified_at": "2026-12-07T20:30:15Z",
   "sandbox_account": "670163018466",
   "steps": [
     {

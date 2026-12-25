@@ -1,0 +1,14 @@
+{
+  "account_id": "670163018466",
+  "compliant": false,
+  "compliant_trails": [],
+  "control": "CloudTrail enabled in all regions",
+  "control_id": "PB-AWS-001",
+  "findings": [
+    "No CloudTrail trails exist in this account."
+  ],
+  "trails_evaluated": 0,
+  "collected_at": "2026-12-25T12:43:36Z",
+  "policy_commit": "f6b9e9beed29f0a1cbe20a01a1a093e95c56d3d1",
+  "workflow_run": "51786922853"
+}
